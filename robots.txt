@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abloommusic.ca/sitemap.xml
